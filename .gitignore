@@ -1,0 +1,23 @@
+
+# Environment variables and secrets
+.env
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Log files
+logs/*.log
+
+# Temporary files
+*.tmp
+
+# VS Code workspace settings
+.vscode/
